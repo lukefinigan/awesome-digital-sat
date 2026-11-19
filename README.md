@@ -43,7 +43,7 @@ Bluebook and College Board's paper tests are under Official. A score from any te
 
 - [Break the Test](https://breakthetest.app/free-practice-tests) - 64 full-length digital practice tests, 37 of them standard adaptive forms, plus a bank of 12,491 questions. Free, with no paid tier, trial or ads. Its questions are not official.
 - [SAT Owl](https://satowl.com/) - Paid product with a free plan that includes a diagnostic with a predicted score, one full-length adaptive practice test, 15 practice questions a day and 5 tutor chats a day.
-- [1600.now Practice Tests](https://1600.now/modules) - Full-length timed tests and single modules, with instant scoring and explanations. Free, with no signup required.
+- [1600.now Practice Tests](https://1600.now/modules) - 36 full-length timed tests and single modules, with instant scoring and explanations. Modules are fixed rather than adaptive. Free, with no signup required.
 
 ## Desmos Calculator
 

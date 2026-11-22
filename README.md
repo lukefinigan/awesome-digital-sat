@@ -51,6 +51,17 @@ Bluebook and College Board's paper tests are under Official. A score from any te
 - [Desmos Calculators on College Board Exams](https://www.desmos.com/static-assets/assessment-pdfs/CollegeBoard_Desmos_Calculator.pdf) - Desmos PDF on how the test graphing calculator differs from the free one: images, folders and notes are disabled, and Log mode is checked automatically for applicable regressions.
 - [Desmos Graphing Calculator](https://www.desmos.com/calculator) - Free graphing calculator in the browser, for learning the tools before switching to the testing version.
 - [1600.now Desmos Trainer](https://1600.now/desmos-trainer) - Timed practice at typing SAT Desmos expressions in a Desmos-style graphing window. Needs a physical keyboard.
+- 1600.now Desmos tutorial graphs - Each graph walks through one SAT technique in Desmos notes and folders, with a worked example, a check, a practice problem and a hidden answer. They open in the free calculator; the testing version has no notes or folders.
+  - [Solve an Equation by Graphing Both Sides](https://www.desmos.com/calculator/p28zncarln) - Graph each side and read the x-value where the lines cross.
+  - [System of Two Linear Equations](https://www.desmos.com/calculator/rahx8jozko) - Enter both equations as given and read the intersection.
+  - [Regression to Find Unknown Constants](https://www.desmos.com/calculator/qhlcxdptun) - Find a, b and c of a quadratic from its points with a tilde regression.
+  - [Table and Linear Regression](https://www.desmos.com/calculator/xrbl4zcafz) - Get slope and y-intercept from a table of values.
+  - [Quadratic Vertex and Zeros](https://www.desmos.com/calculator/8rydajnwvn) - Read zeros, vertex and minimum or maximum value off the graph.
+  - [Circle From a General-Form Equation](https://www.desmos.com/calculator/rozylz6xyj) - Find center and radius with sliders, plus the formula.
+  - [Mean, Median and Standard Deviation](https://www.desmos.com/calculator/mkbvcocszg) - List statistics, and what happens when one value changes.
+  - [Percent Change and Exponential Model](https://www.desmos.com/calculator/e3pz6xozkn) - Growth and decay with sliders, and when a value crosses a target.
+  - [Line Through Two Points](https://www.desmos.com/calculator/gvgc6zfrh9) - Slope, y-intercept, and parallel and perpendicular slopes.
+  - [System of Inequalities](https://www.desmos.com/calculator/rjk2qkykfu) - Shade each inequality and test answer-choice points.
 
 ## Reading, Writing and Vocabulary
 

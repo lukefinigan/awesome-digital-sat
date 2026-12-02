@@ -76,6 +76,7 @@ Bluebook and College Board's paper tests are under Official. A score from any te
 - [Build Your SAT Suite Study Plan](https://satsuite.collegeboard.org/practice/build-your-study-plan) - College Board's list of study activities, from 15-minute quick tasks to longer sessions, to arrange around your own schedule.
 - [OnePrep Study Planner](https://www.oneprep.com/study-planner) - Free personalized plan built from a test date and target score, followed in short daily sessions.
 - [1600.now Study Plan Generator](https://1600.now/sat-study-plan-generator) - Daily schedule of timed assignments built from entered scores or an uploaded score report. Free with an account.
+- [Ashore SAT Study Plan](https://tryashore.com/sat/study-plan) - Day-by-day plan built from a test date, current score, target score and daily study time, for anywhere from 3 days to 4 months. Free, with no account. Ashore also sells paid SAT prep.
 
 ## Free Tutoring and Communities
 

@@ -88,6 +88,8 @@ Bluebook and College Board's paper tests are under Official. A score from any te
 - [College Scorecard](https://collegescorecard.ed.gov/) - U.S. Department of Education data on costs, student debt, graduation rates, admissions test scores and acceptance rates.
 - [1600.now National Merit Cutoffs](https://1600.now/psat-national-merit-cutoffs) - PSAT Semifinalist cutoffs by state for the classes of 2027 and 2026, from National Merit Scholarship Corporation announcements and state cutoffs reported by Compass and McElroy Tutoring, with a Selection Index calculator.
 
+- [SATCalcPro](https://satcalcpro.com/) - Free, no-signup Digital SAT score estimator that converts correct answers by module into an estimated 400–1600 score.
+
 ## How to Choose
 
 - Take one Bluebook practice test before choosing anything else. Its score report in My Practice shows which skills cost you points, and that decides which of the resources above you need.
